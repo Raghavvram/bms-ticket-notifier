@@ -1,4 +1,77 @@
 {
-  "shows": {},
-  "dates": {}
+  "shows": {
+    "PCAN|50055|20261221|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "12:40 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PCAN|50055|20261221|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "12:40 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PCAN|50054|20261221|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "04:05 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PCAN|50054|20261221|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "04:05 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PCAN|50053|20261221|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "07:30 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "1"
+    },
+    "PCAN|50053|20261221|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "07:30 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    },
+    "PCAN|50052|20261221|PRIME": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:55 PM",
+      "date": "20261221",
+      "cat": "PRIME",
+      "price": "270.98",
+      "status": "2"
+    },
+    "PCAN|50052|20261221|CLASSIC": {
+      "venue": "PVR: VR Chennai, Anna Nagar",
+      "time": "10:55 PM",
+      "date": "20261221",
+      "cat": "CLASSIC",
+      "price": "121.74",
+      "status": "3"
+    }
+  },
+  "dates": {
+    "20261218": "AVAILABLE",
+    "20261219": "AVAILABLE",
+    "20261220": "AVAILABLE",
+    "20261221": "BOOKABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "AVAILABLE",
+    "20261224": "NOT_OPEN"
+  }
 }
